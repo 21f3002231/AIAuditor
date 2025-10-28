@@ -1,0 +1,169 @@
+:root {
+  --cream: #FEF3E2;
+  --amber: #FAB12F;
+  --tangerine: #FA812F;
+  --crimson: #DD0303;
+  --text-dark: #3B2A1A;
+  --text-muted: #6B5B4A;
+  --border: #b29e81; /* Slightly richer than before for visibility */
+  --shadow: rgba(250, 129, 47, 0.1);
+  --radius: 12px;
+  --transition: 0.25s ease;
+  font-family: "Manrope", "Inter", "Roboto", sans-serif;
+}
+
+/* Body stays clean white */
+body {
+  background: #fff;
+  color: var(--text-dark);
+  font-family: "Manrope", "Inter", sans-serif;
+}
+
+/* Main container */
+.sources-container {
+  background: #fff;
+  border-radius: var(--radius);
+  border: 1.5px solid var(--border);
+  box-shadow: 0 6px 16px var(--shadow);
+  padding: 36px;
+  max-width: 700px;
+  margin: 50px auto;
+  transition: box-shadow var(--transition), border-color var(--transition);
+}
+
+.sources-container:hover {
+  border-color: var(--amber);
+  box-shadow: 0 10px 26px var(--shadow);
+}
+
+/* Title */
+.sources-container h2 {
+  text-align: center;
+  color: var(--tangerine);
+  font-size: 2rem;
+  margin-bottom: 28px;
+  letter-spacing: 0.5px;
+  font-weight: 700;
+}
+
+/* Add Form Section */
+.add-form {
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
+  margin-bottom: 32px;
+}
+
+.add-form input,
+.add-form textarea {
+  padding: 12px 14px;
+  border-radius: 8px;
+  border: 1.5px solid #FAB12F;
+  background: #fff;
+  color: var(--text-dark);
+  font-size: 15px;
+  transition: border var(--transition), box-shadow var(--transition);
+}
+
+.add-form input:focus,
+.add-form textarea:focus {
+  border-color: #FAB12F;
+  box-shadow: 0 0 0 3px rgba(250, 129, 47, 0.25);
+  outline: none;
+}
+
+/* Website List */
+.website-list {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+}
+
+.website-list li {
+  background: var(--cream);
+  border: 1.5px solid #FAB12F;
+  border-radius: var(--radius);
+  padding: 20px;
+  margin-bottom: 18px;
+  box-shadow: 0 1px 5px var(--shadow);
+  transition: transform var(--transition), box-shadow var(--transition), border-color var(--transition);
+}
+
+.website-list li:hover {
+  transform: translateY(-3px);
+  box-shadow: 0 4px 10px var(--shadow);
+  border-color: #FAB12F;
+}
+
+/* Website text */
+.website-list strong {
+  color: var(--tangerine);
+  font-weight: 600;
+}
+
+.website-list br {
+  margin-bottom: 6px;
+}
+
+.div-btn{
+    display: flex;
+    justify-content: center;
+    gap: 10px;
+    margin-top: 10px;
+}
+/* From Uiverse.io by Gaurav-WebDev */ 
+.button {
+  height: 50px;
+  width: 200px;
+  position: relative;
+  background-color: transparent;
+  cursor: pointer;
+  border: 2px solid #252525;
+  overflow: hidden;
+  border-radius: 30px;
+  color: #333;
+  transition: all 0.5s ease-in-out;
+}
+
+.btn-txt {
+  z-index: 1;
+  font-weight: 800;
+  letter-spacing: 4px;
+}
+
+.type1::after {
+  content: "";
+  position: absolute;
+  left: 0;
+  top: 0;
+  transition: all 0.5s ease-in-out;
+  background-color: #333333;
+  border-radius: 30px;
+  visibility: hidden;
+  height: 10px;
+  width: 10px;
+  z-index: -1;
+}
+
+.button:hover {
+  box-shadow: 1px 1px 200px #FAB12F;
+  color: #FAB12F;
+  border: none;
+}
+
+.type1:hover::after {
+  visibility: visible;
+  transform: scale(100) translateX(2px);
+}
+
+
+/* Responsive adjustments */
+@media (max-width: 650px) {
+  .sources-container {
+    padding: 24px;
+  }
+
+  .website-list li {
+    padding: 16px;
+  }
+}

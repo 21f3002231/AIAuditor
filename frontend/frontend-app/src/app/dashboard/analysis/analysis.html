@@ -1,0 +1,28 @@
+<div class="analysis-container">
+  <h2 class="page-title">Website Analysis Reports</h2>
+  <button (click)="loadReports()">Show Analysis</button>
+  <ul class="report-list">
+    <li *ngFor="let r of reports" class="report-card">
+      <div class="report-header">
+        <h3>Report #{{ r.id }}</h3>
+        <span class="report-date">
+          {{ r.created_at | date:'medium' }}
+        </span>
+      </div>
+
+      <div class="report-details">
+        
+        <p><strong>Website ID:</strong> {{ r.website_id }}</p>
+        <p><strong>Summary:</strong></p>
+        <div class="report-summary">
+          {{ r.report_summary }}
+        </div>
+
+        <details class="report-json">
+          <summary>View Full Report (JSON)</summary>
+          <pre>{{ r.full_report | json }}</pre>
+        </details>
+      </div>
+    </li>
+  </ul>
+</div>

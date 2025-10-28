@@ -1,0 +1,18 @@
+.reports-wrapper {
+  padding: 2rem;
+  font-family: Arial, sans-serif;
+}
+
+.report-list {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 1.2rem;
+}
+
+.report-card {
+  background: #f9f9f9;
+  border-radius: 12px;
+  padding: 1rem 1.5rem;
+  box-shadow: 0 5px 15px rgba(0,0,0,0.1);
+  flex: 1 1 240px;
+}

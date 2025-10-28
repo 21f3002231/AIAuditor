@@ -1,0 +1,55 @@
+<div class="rules-sops">
+  <h2>Rules & SOPs</h2>
+
+  <!-- Add New Rule -->
+  <div class="card add-rule">
+    <input
+      type="text"
+      [(ngModel)]="newRule"
+      placeholder="Enter a new rule..."
+    />
+    <div class="card1">
+        <button class="btn primary" (click)="addRule()">
+      <span>＋</span> Add Rule
+    </button>
+    <button class="btn primary" (click)="loadData()">Show Rules</button>
+    </div>
+    
+  </div>
+
+  <!-- Rules List -->
+  <div class="card">
+    <h3>Current Rules</h3>
+    <ul class="rules-list" *ngIf="rules.length > 0; else noRules">
+      <li *ngFor="let rule of rules" class="rule-item">
+        <span class="rule-text">{{ rule.rule_text }}</span>
+        <button class="btn1 danger" (click)="deleteRule(rule.id)">🗑 Delete</button>
+      </li>
+    </ul>
+    <ng-template #noRules>
+      <p class="empty">No rules added yet.</p>
+    </ng-template>
+  </div>
+
+  <!-- SOP Upload -->
+  <div class="card upload-sop">
+    <h3>Upload SOP File</h3>
+    <input type="file" id="sop-upload" (change)="onFileChange($event)" />
+    <button class="btn secondary" (click)="uploadSOP()">
+      <span>↑</span> Upload SOP
+    </button>
+  </div>
+
+  <!-- SOP Files List -->
+  <div class="card">
+    <h3>Uploaded SOP Files</h3>
+    <ul class="sop-list" *ngIf="sops.length > 0; else noSops">
+      <li *ngFor="let sop of sops" class="sop-item">
+        <a [href]="sop.file_url" target="_blank">{{ sop.file_name }}</a>
+      </li>
+    </ul>
+    <ng-template #noSops>
+      <p class="empty">No SOP files uploaded yet.</p>
+    </ng-template>
+  </div>
+</div>

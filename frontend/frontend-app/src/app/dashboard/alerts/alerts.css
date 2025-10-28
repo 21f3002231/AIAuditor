@@ -1,0 +1,69 @@
+/* =============================
+   ALERTS PAGE STYLES
+   ============================= */
+
+.alerts-container {
+  background-color: #fffaf3; /* light cream base */
+  min-height: 100vh;
+  padding: 2rem 3rem;
+  font-family: "Poppins", sans-serif;
+  color: #4a3f35;
+}
+
+.alerts-container h2 {
+  color: #b71c1c; /* deep crimson */
+  margin-bottom: 1.5rem;
+  text-align: center;
+  font-size: 1.8rem;
+  font-weight: 600;
+  letter-spacing: 0.5px;
+}
+
+.alert-list {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+  display: grid;
+  gap: 1.2rem;
+}
+
+.alert-list li {
+  background-color: #fff8e1;
+  border-radius: 12px;
+  padding: 1.2rem 1.5rem;
+  box-shadow: 0 4px 10px rgba(255, 152, 0, 0.25);
+  transition: all 0.25s ease;
+  border-left: 6px solid #ffb74d;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.alert-list li:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 6px 14px rgba(255, 87, 34, 0.35);
+}
+
+/* Severity coloring */
+.alert-list li.low {
+  border-left-color: #ffd54f; /* amber */
+}
+
+.alert-list li.medium {
+  border-left-color: #ff9800; /* bright tangerine */
+}
+
+.alert-list li.high {
+  border-left-color: #d32f2f; /* crimson red */
+}
+
+.tag {
+  background-color: #ff7043; /* tangerine */
+  color: white;
+  border-radius: 6px;
+  padding: 0.2rem 0.6rem;
+  font-size: 0.75rem;
+  font-weight: 600;
+  letter-spacing: 0.5px;
+  box-shadow: 0 2px 6px rgba(255, 87, 34, 0.25);
+}

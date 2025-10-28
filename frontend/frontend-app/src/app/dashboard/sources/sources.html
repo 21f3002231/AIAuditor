@@ -1,0 +1,23 @@
+<div class="sources-container">
+  <h2>Sources</h2>
+
+  <div class="add-form">
+    <input type="text" [(ngModel)]="name" placeholder="Website Name" />
+    <input type="text" [(ngModel)]="url" placeholder="Website URL" />
+    <textarea [(ngModel)]="sop" placeholder="Optional SOP Text"></textarea>
+    <div class="div-btn">
+      <button (click)="addWebsite()" class="button">Add Website</button>
+      <button (click)="loadWebsites()">Show Websites</button>
+    </div>
+    
+  </div>
+
+  <ul class="website-list">
+    <li *ngFor="let site of websites">
+      <strong>{{ site.name }}</strong> - {{ site.url }} <br>
+      Added: {{ site.datetime || site.created_at | date:'short' }} <br>
+      <button (click)="analyzeWebsite(site.id)">Analyze</button>
+      <button (click)="deleteWebsite(site.id)">Delete</button>
+    </li>
+  </ul>
+</div>

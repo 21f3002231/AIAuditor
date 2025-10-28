@@ -1,0 +1,14 @@
+<div class="alerts-container">
+  <h2 class="page-title">Compliance Alerts</h2>
+
+  <ul class="alert-list">
+    <li *ngFor="let a of alerts" class="alert-card" [ngClass]="a.severity">
+      <div class="alert-header">
+        <strong>{{ a.alert_type }}</strong>
+        <span class="severity">{{ a.severity | uppercase }}</span>
+      </div>
+      <p class="alert-message">{{ a.message }}</p>
+      <small class="alert-date">{{ a.created_at | date:'medium' }}</small>
+    </li>
+  </ul>
+</div>

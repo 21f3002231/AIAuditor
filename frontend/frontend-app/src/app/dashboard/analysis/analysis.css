@@ -1,0 +1,63 @@
+/* =============================
+   ANALYSIS PAGE STYLES
+   ============================= */
+
+.analysis-container {
+  background-color: #fffaf3; /* light cream */
+  min-height: 100vh;
+  padding: 2rem 3rem;
+  font-family: "Poppins", sans-serif;
+  color: #4a3f35;
+}
+
+.analysis-container h2 {
+  color: #c62828; /* crimson accent */
+  margin-bottom: 1.5rem;
+  text-align: center;
+  font-size: 1.8rem;
+  font-weight: 600;
+  letter-spacing: 0.5px;
+}
+
+.report-list {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  display: grid;
+  gap: 1.2rem;
+}
+
+.report-card {
+  background-color: #fff8e1; /* light amber */
+  border-left: 6px solid #ff7043; /* tangerine border */
+  border-radius: 12px;
+  padding: 1.5rem;
+  box-shadow: 0 4px 10px rgba(255, 140, 0, 0.2);
+  transition: all 0.25s ease;
+}
+
+.report-card:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 6px 14px rgba(255, 87, 34, 0.3);
+}
+
+.report-card h3 {
+  margin: 0 0 0.5rem 0;
+  font-size: 1.2rem;
+  color: #e65100; /* deep tangerine */
+}
+
+.report-card p {
+  margin: 0.3rem 0;
+  font-size: 0.95rem;
+}
+
+.report-card pre {
+  background-color: #fff3e0;
+  border-radius: 8px;
+  padding: 0.8rem;
+  font-size: 0.85rem;
+  overflow-x: auto;
+  border: 1px solid #ffe0b2;
+  color: #5d4037;
+}

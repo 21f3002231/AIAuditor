@@ -1,0 +1,10 @@
+<div class="reports-wrapper">
+  <h2>Generated Reports</h2>
+  <div class="report-list">
+    <div class="report-card" *ngFor="let report of reports">
+      <h3>{{ report.name }}</h3>
+      <p>Status: <strong>{{ report.status }}</strong></p>
+      <p>Date: {{ report.date }}</p>
+    </div>
+  </div>
+</div>

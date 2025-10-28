@@ -1,0 +1,10 @@
+<div class="dashboard-wrapper">
+  <h1>Welcome, {{ userRole | titlecase }}</h1>
+
+  <div class="cards">
+    <div class="card" *ngFor="let c of cards" [style.borderTopColor]="c.color">
+      <h2>{{ c.title }}</h2>
+      <p [style.color]="c.color">{{ c.value }}</p>
+    </div>
+  </div>
+</div>

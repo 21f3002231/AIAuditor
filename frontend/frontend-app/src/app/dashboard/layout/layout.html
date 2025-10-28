@@ -1,0 +1,31 @@
+<!-- src/app/dashboard/layout/layout.html -->
+<div class="layout">
+  <aside class="sidebar">
+    <div>
+      <h2 class="logo">ComplianceApp</h2>
+      <nav>
+        <a routerLink="dashboard" routerLinkActive="active" [routerLinkActiveOptions]="{ exact: true }">🏠 Dashboard</a>
+        <a routerLink="sources" routerLinkActive="active">Sources</a>
+        <a routerLink="rulessop" routerLinkActive="active">Rules & SOPs</a>
+        <a routerLink="analysis" routerLinkActive="active">Analysis Results</a>
+        <a routerLink="alerts" routerLinkActive="active">⚠️ Alerts</a>
+        <a routerLink="reports" routerLinkActive="active">📊 Reports</a>
+        <a routerLink="users" routerLinkActive="active">Users</a>
+        <a routerLink="settings" routerLinkActive="active">Settings</a>
+      </nav>
+    </div>
+    
+    <div class="logout">
+      <button (click)="logout()"> Logout</button>
+    </div>
+  </aside>
+
+  <main class="main-content">
+    <header>
+      <span>Logged in as: {{ userRole | titlecase }}</span>
+    </header>
+    <section class="content-area">
+      <router-outlet></router-outlet>
+    </section>
+  </main>
+</div>

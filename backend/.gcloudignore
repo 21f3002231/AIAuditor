@@ -1,0 +1,21 @@
+# Ignore Python virtual environment
+venv/
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# Ignore test files
+test_*.py
+.pytest_cache/
+
+# Ignore local files
+.env
+*.log
+temp/*
+!temp/.gitkeep
+
+# Ignore git
+.git/
+.gitignore
+
