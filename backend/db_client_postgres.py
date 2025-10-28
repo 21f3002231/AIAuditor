@@ -14,11 +14,11 @@ load_dotenv()
 
 # Digital Ocean PostgreSQL Connection Configuration
 DB_CONFIG = {
-    'host': os.getenv('POSTGRES_HOST', 'postgres-aiaudit-do-user-27323449-0.i.db.ondigitalocean.com'),
+    'host': os.getenv('POSTGRES_HOST'),
     'port': int(os.getenv('POSTGRES_PORT', 25060)),
-    'database': os.getenv('POSTGRES_DATABASE', 'defaultdb'),
-    'user': os.getenv('POSTGRES_USER', 'doadmin'),
-    'password': os.getenv('POSTGRES_PASSWORD', 'your_password_from_digital_ocean_dashboard'),
+    'database': os.getenv('POSTGRES_DATABASE'),
+    'user': os.getenv('POSTGRES_USER'),
+    'password': os.getenv('POSTGRES_PASSWORD'),
     'sslmode': 'require'
 }
 

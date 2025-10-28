@@ -115,7 +115,7 @@ sudo systemctl reload nginx
 ```bash
 psql -h postgres-aiaudit-do-user-27323449-0.i.db.ondigitalocean.com \
      -U doadmin -d defaultdb -p 25060
-# Password: AVNS_xN3rQSxDjcg1g3uxroo
+# Enter your password when prompted
 ```
 
 ### Common Queries

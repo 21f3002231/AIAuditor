@@ -11,12 +11,12 @@ Complete guide to deploy AI Auditor to Digital Ocean with PostgreSQL database.
 
 ## 🔐 Database Credentials
 
-Your PostgreSQL database is already set up with these credentials:
+Your PostgreSQL database credentials (keep these secure, never commit to git):
 - **Host:** postgres-aiaudit-do-user-27323449-0.i.db.ondigitalocean.com
 - **Port:** 25060
 - **Database:** defaultdb
 - **Username:** doadmin
-- **Password:** AVNS_xN3rQSxDjcg1g3uxroo
+- **Password:** [Your password from Digital Ocean dashboard]
 - **SSL Mode:** require
 
 ---
@@ -82,7 +82,7 @@ psql -h postgres-aiaudit-do-user-27323449-0.i.db.ondigitalocean.com \
      -p 25060 \
      -f /var/www/aiauditor/backend/schema.sql
 
-# Enter password when prompted: AVNS_xN3rQSxDjcg1g3uxroo
+# Enter password when prompted
 ```
 
 **Expected output:** You should see success messages for table creation.
